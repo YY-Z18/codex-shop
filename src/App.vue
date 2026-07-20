@@ -12,7 +12,7 @@ const categories = [
 const drinks = [
   { name: '龙井青提', description: '鲜龙井 · 阳光青提 · 茉莉香', price: 19, type: 'tea fruit', color: 'green', badge: 'NEW', icon: '🍵' },
   { name: '岛屿厚乳茶', description: '锡兰红茶 · 厚乳 · 黑糖珍珠', price: 22, type: 'milk', color: 'beige', icon: '🧋' },
-  { name: '莓莓云朵', description: '云南草莓 · 轻乳 · 云朵奶盖', price: 24, type: 'fruit', color: 'pink', badge: '季节限定', icon: '🍓' }
+  { name: '莓莓云朵', description: '云南草莓 · 轻乳 · 云朵奶盖', price: 18, type: 'fruit', color: 'pink', badge: '季节限定', icon: '🍓' }
 ]
 
 const selectedCategory = ref('all')
